@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <launch>
     <!-- Launch socket rosbridge server -->
-    <include file="$(find rosbridge_server)/launch/rosbridge_websocket.launch" />
+    <include file="$(find rosbridge_server)/launch/rosbridge_websocket.launch" > 
+        <arg name="port" value="7001"/>
+    </include>
 
     <!-- Generate compressed images -->
     <include file="$(find rviz_camera_stream_examples_tc)/launch/compressed_images.launch" />
